@@ -7,10 +7,10 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { tw } from '@/lib/rtl';
 
 const TAB_CONFIG: Record<string, { icon: typeof Home; label: string }> = {
-  index: { icon: Home, label: 'בית' },
-  logbook: { icon: BookOpen, label: 'יומן' },
-  community: { icon: Users, label: 'קהילה' },
-  sites: { icon: Compass, label: 'אתרים' },
+  index: { icon: Home, label: 'Home' },
+  logbook: { icon: BookOpen, label: 'Logbook' },
+  community: { icon: Users, label: 'Community' },
+  sites: { icon: Compass, label: 'Sites' },
 };
 
 const ACTIVE_COLOR = '#1e3a5f';
